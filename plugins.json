@@ -19,7 +19,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd",
-    "filesize": 118915,
     "hash": "e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd"
   },
   {
@@ -43,13 +42,12 @@
     "iconUrl": "https://diziasya.com/apple-touch-icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
-    "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
-    "filesize": 139017
+    "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/DiziKorea.cs3?v=4c10177811c9",
-    "status": 3,
-    "version": 9,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/DiziKorea.cs3?v=e2d6cc1031b5",
+    "status": 1,
+    "version": 10,
     "name": "DiziKorea",
     "internalName": "DiziKorea",
     "authors": [
@@ -58,7 +56,7 @@
       "kraptor"
     ],
     "description": "Asya dizileri ve filmleri. Yayınlanmamış bölümlerde 'Bu bölümü sizler için hazırlıyoruz' bilgisi bölüm açıklamasında gösterilir.",
-    "fileSize": 121563,
+    "fileSize": 128877,
     "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
     "language": "tr",
     "tvTypes": [
@@ -67,9 +65,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-4c10177811c985a4cbd5e21067fb2cb96c4ab665222365e2b4e5fbff4a1fbe4a",
-    "filesize": 121563,
-    "hash": "4c10177811c985a4cbd5e21067fb2cb96c4ab665222365e2b4e5fbff4a1fbe4a"
+    "fileHash": "sha256-e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890",
+    "hash": "e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/TRasyalog.cs3?v=c6c1e83192ae",
@@ -93,7 +90,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyalog.co&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c",
-    "filesize": 109206,
     "hash": "c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c"
   },
   {
@@ -118,16 +114,16 @@
     "fileHash": "sha256-dbe277fc70a32547012098e0724ab5ca10d770f0d271ecf5e939b85d232ad38e"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/asya/WebDramaTurkey.cs3?v=a6711d784bc0",
-    "status": 3,
-    "version": 10,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/WebDramaTurkey.cs3?v=28bcd85f3102",
+    "status": 1,
+    "version": 11,
     "name": "WebDramaTurkey",
     "internalName": "WebDramaTurkey",
     "authors": [
       "Wiojelt"
     ],
     "description": "WebDramaTurkey · Asya ve Kore dizileri, Çin, Japon dizileri ve filmleri tek sağlayıcıda.",
-    "fileSize": 140524,
+    "fileSize": 146269,
     "repositoryUrl": "https://github.com/Wiojelt/WioAsya",
     "language": "tr",
     "tvTypes": [
@@ -138,7 +134,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/WebDramaTurkey.svg",
     "apiVersion": 1,
-    "fileHash": "sha256-a6711d784bc0f995b8dac2c899ec4bcd36138052e6e403522d2855238942d9a2"
+    "fileHash": "sha256-28bcd85f3102b983a77f7e3ab215bbf91f0a278c2772fb07f7ba6bc05e5eb5eb",
+    "hash": "28bcd85f3102b983a77f7e3ab215bbf91f0a278c2772fb07f7ba6bc05e5eb5eb"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/HintFilmIzle.cs3?v=3b0d59a0f9bd",
@@ -161,7 +158,6 @@
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/assets/hintfilmizle.png",
     "apiVersion": 1,
     "fileHash": "sha256-3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741",
-    "filesize": 166127,
     "hash": "3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741"
   }
 ]
